@@ -35,3 +35,13 @@
 4. El archivo se comienza a descargar y le damos todos los permisos necesarios, y se finalizará la instalación
 ![Python descargado](https://github.com/luisf618/Taller0001/blob/main/Paso%204%20Python.png?raw=true)
 ### Instalación de SublimeText
+1. Abrimos el link: https://www.sublimetext.com/3
+![Página de SublimeText](https://github.com/luisf618/Taller0001/blob/main/Paso%201%20SublimeText.png?raw=true)
+2. Seleccionamos el link dependiendo del sistema operatico y los bits del mismo, y se comenzará a descargar el isntalador
+![Link de descarga](https://github.com/luisf618/Taller0001/blob/main/Paso%202%20SublimeText.png?raw=true)
+3. Abrimos el instalador y damos los permisos correspondientes
+![Instalador de SublimeText](https://github.com/luisf618/Taller0001/blob/main/Paso%203%20SublimeText.png?raw=true)
+4. Seleccionamos la ubicación del archivo y luego Next
+![Ubicación del archivo](https://github.com/luisf618/Taller0001/blob/main/Paso%204%20SublimeText.png?raw=true)
+5. Elegimos Finish para que se finalice la descarga y ya está instalado SublimeText
+![Aplicación instalada](https://github.com/luisf618/Taller0001/blob/main/Paso%205%20SublimeText.png?raw=true)
